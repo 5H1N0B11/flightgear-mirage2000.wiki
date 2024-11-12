@@ -1,3 +1,25 @@
-Welcome to the documentation of the [Dassault Mirage 2000](https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/) for the [FlightGear](https://www.flightgear.org/) open source flight simulator.
+Welcome to the documentation of the [Dassault Mirage 2000](https://en.wikipedia.org/wiki/Dassault_Mirage_2000) for the [FlightGear](https://www.flightgear.org/) open source flight simulator.
 
-The Mirage 2000 modelled here is the -5 version ("Dash 5"/"tiret cinque"), but the bi-place versions 2000D/N and 2000-B are also modelled to a certain degree (weapons, exterior 3d).
+The Mirage 2000 modelled here is the -5 version ("Dash 5"/"tiret cinque"), but the bi-place versions 2000D/N and 2000-B are also modelled to a certain degree (weapons, exterior 3d, cockpit not yet).
+
+The goal of this wiki is to be the most up to date source of information for pilots of this model - in line with recent development of features.
+
+# Other Documentation # 
+
+Apart from this wiki documentation, there are other sources of documentation for the FlightGear version:
+* The [wiki page](https://wiki.flightgear.org/Dassault_Mirage_2000-5) on the official [FlightGear wiki](https://wiki.flightgear.org/) (not very well maintained)
+* When you download the aircraft, then in the "Docs" folder there is an extensive manual in [PDF format](https://en.wikipedia.org/wiki/PDF) (being the original source ("copy") of this wiki, which will eventually replace the document)
+* The main and original author of the FlightGear version has some [5H1N0B1 YouTube videos](https://www.youtube.com/@5H1N0B1/videos) (a bit aged)
+
+[RAZBAM](https://www.razbamsimulationsllc.com/) has made a remarkable simulation of the Mirage 2000C variant for [DCS](https://www.digitalcombatsimulator.com/en/index.php). There is quite some documentation for it and an active forum, but it is an earlier variant for the Mirage 2000 and therefore has somewhat other capabilities and a distinctively different cockpit.
+
+# Credits # 
+
+* Renaud “Wolf” Roquefort has written the first extensive documentation. This wiki is an enhanced copy of it.
+* The authors of the model: Helijah (3D), 5H1N0B1 (Weapons, Systems), Richard Harrison (FDM), Leto, Josh Davidson (FCS/FBW/Autopilot), hardball, Domokos Juttner (Rudolf), F-Sig, J Maverick 16, legoboyvdlp, onox, ravenclaw_007, Niall "Salmon" Roe, Marsdolphin, R. "Wolf" Roquefort, Rick Gruber-Riemer
+* The authors of the common weapons and radar systems for [OpRedFlag](https://github.com/NikolaiVChr/OpRedFlag), on which this model depends and which makes it possible, to use the plane in air and ground attack as part of military simulation in the [OPRF](https://opredflag.com/) (Open Red Flag) community.
+
+# GPL-2 # 
+
+This model is licensed with [GNU GPL](https://en.wikipedia.org/wiki/GNU_General_Public_License) version 2. See the [licence information](https://github.com/5H1N0B11/flightgear-mirage2000/blob/master/Mirage-2000/COPYING) in the repo.
+
