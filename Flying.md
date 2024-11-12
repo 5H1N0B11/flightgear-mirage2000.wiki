@@ -31,10 +31,14 @@ The Mirage 2000 normally cruises between angels 35 and angels 40 (35,000 - 40,00
 
 While it has a bi-sonic flight possibility, it consumes lots of fuel. It is thus advised to stay sub-sonic during cruise flights, without using afterburners. With cargo loadout and without using afterburners, the Mirage can fly for more than two hours. For long cruises, it is advised to use the navigation, altitude and speed autopilots.
 
-NB: The 1700l dropable tanks are not supersonic.
-
 # Visual Landing #
 
-Lower the gears when you are below 195 knots, then approach the runway at 175 knots (for 15% fuel left; add 5 knots every 20% additional fuel). If by night, put the landing lights on. On final approach, hold an angle of attack of between 6 and 9 degrees. When passing the runway threshold, flare and bring the aircraft to an angle of attack of 12 degrees. You should land at 145 knots (for 15% fuel left; add 5 knots every 20% additional fuel). When touching down, wait for the aircraft to slow down to 135 knots and apply pedal brakes, and drag parachute (key ``o``) if necessary (heavy loadout or short runway).
+Lower the gears when you are below 195 knots, then approach the runway at 175 knots (for 15% fuel left; add 5 knots every 20% additional fuel). If by night, put the landing lights on. On final approach, hold an angle of attack of between 6 and 9 degrees. When passing the runway threshold, flare and bring the aircraft to an angle of attack of 12 degrees. You should land at 145 knots (for 15% fuel left; add 5 knots every 20% additional fuel). When touching down, wait for the aircraft to slow down to 135 knots and apply pedal brakes. Use the brake parachute (key ``o`` to deploy) if necessary (heavy loadout or short runway) - and then release when not needed any more (same key ``o``).
 
 The easiest way to get approach and touchdown right is placing the inverted "T" at the bottom of the HUD on the runway threshold and regulate speed with throttle, such that the flightpath marker is on top of the inverted T. When at speeds below 200 and high [angles of attack](https://en.wikipedia.org/wiki/Angle_of_attack) you have to be ready to apply quite some throttle to keep a steady decent rate!
+
+# Miscellaneous #
+
+* When heavily loaded, the [fly-by-wire system(FBW)](https://en.wikipedia.org/wiki/Fly-by-wire) should be set correctly to lower allowable flight limits in order to save the structure: ``Mirage2000=>Options=> Change A/A to CHARGES``.
+* Afterburners engage when throttle moves past 85%.
+* The 1700l dropable tanks are not supersonic.
