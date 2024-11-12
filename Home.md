@@ -10,6 +10,7 @@ Apart from this wiki documentation, there are other sources of documentation for
 * The [wiki page](https://wiki.flightgear.org/Dassault_Mirage_2000-5) on the official [FlightGear wiki](https://wiki.flightgear.org/) (not very well maintained)
 * When you download the aircraft, then in the "Docs" folder there is an extensive manual in [PDF format](https://en.wikipedia.org/wiki/PDF) (being the original source ("copy") of this wiki, which will eventually replace the document)
 * The main and original author of the FlightGear version has some [5H1N0B1 YouTube videos](https://www.youtube.com/@5H1N0B1/videos) (a bit aged)
+* The excellently modelled FlightGear version of the [F-16[(https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon) has a very well written [wiki](https://github.com/NikolaiVChr/f16/wiki), which also explains concepts (e.g. how a radar works).
 
 [RAZBAM](https://www.razbamsimulationsllc.com/) has made a remarkable simulation of the Mirage 2000C variant for [DCS](https://www.digitalcombatsimulator.com/en/index.php). There is quite some documentation for it and an active forum, but it is an earlier variant for the Mirage 2000 and therefore has somewhat other capabilities and a distinctively different cockpit.
 
@@ -18,6 +19,7 @@ Apart from this wiki documentation, there are other sources of documentation for
 * Renaud “Wolf” Roquefort has written the first extensive documentation. This wiki is an enhanced copy of it.
 * The authors of the model: Helijah (3D), 5H1N0B1 (Weapons, Systems), Richard Harrison (FDM), Leto, Josh Davidson (FCS/FBW/Autopilot), hardball, Domokos Juttner (Rudolf), F-Sig, J Maverick 16, legoboyvdlp, onox, ravenclaw_007, Niall "Salmon" Roe, Marsdolphin, R. "Wolf" Roquefort, Rick Gruber-Riemer
 * The authors of the common weapons and radar systems for [OpRedFlag](https://github.com/NikolaiVChr/OpRedFlag), on which this model depends and which makes it possible, to use the plane in air and ground attack as part of military simulation in the [OPRF](https://opredflag.com/) (Open Red Flag) community.
+* The authors of the [FlighGear F-16](https://github.com/NikolaiVChr/f16) are a constant source of inspiration - and the level of sophistication of the model is what the M2000 is aiming for, but maybe never will get on par with.
 
 # GPL-2 # 
 
