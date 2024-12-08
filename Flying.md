@@ -37,6 +37,10 @@ Lower the gears when you are below 195 knots, then approach the runway at 175 kn
 
 The easiest way to get approach and touchdown right is placing the inverted "T" at the bottom of the HUD on the runway threshold and regulate speed with throttle, such that the flightpath marker is on top of the inverted T. When at speeds below 200 and high [angles of attack](https://en.wikipedia.org/wiki/Angle_of_attack) you have to be ready to apply quite some throttle to keep a steady decent rate!
 
+# Navigation #
+
+To switch between displaying heading in true North vs. magnetic North, use the second button from right on the lower button row of the VTB.
+
 # Miscellaneous #
 
 * When heavily loaded, the [fly-by-wire system(FBW)](https://en.wikipedia.org/wiki/Fly-by-wire) should be set correctly to lower allowable flight limits in order to save the structure: ``Mirage2000=>Options=> Change A/A to CHARGES``.
