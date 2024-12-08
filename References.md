@@ -11,11 +11,23 @@ Content:
 
 ## B: Dassault Mirage 2000: Flying in Air Forces around the World ##
 
-ref: Duke Hawkins; HMH Publications; HMH-DH-003; ISBN: 978-2-9602488-2-1; 108 pages
+Ref: Duke Hawkins; HMH Publications; HMH-DH-003; ISBN: 978-2-9602488-2-1; 108 pages
 
 Content:
-* In general: high resolution and high detail photos of all parts for the Mirage - and all models.
-* Very few cockpit pictures - and instruments are not on.
+* In general: High resolution and high detail photos of all parts for the Mirage - and all models.
+* Very few cockpit pictures - and instruments are not turned on.
+* Very few weapons pictures - and only a minor selection.
+
+## C: 35 Years of Air Superiority ##
+
+Ref: John Lekkas, 2023; Eagle Aviation; ISBN 978-618-85165-3-3; 124 pages
+
+Content:
+* In general: Tells the story (in Greek and English) of the Hellenic Air Force 331 squadron "Theseus" and their use of the Mirage 2000-5 Mk2.
+* Quite a few high resolution cockpit and weapons pictures.
+* Cockpit pictures: p. 9, 52 (not turned on)
+* Instrument pictures: p. 25/81/88/89 (turned on - by night), p. 80 (turned on - by night backseat), p.88 (high resolution VTM)
+* HUD pictures (guns against F-16): p. 1/5/43/102
 
 # Articles #
 
