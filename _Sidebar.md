@@ -1,5 +1,3 @@
-[[Welcome]]
-
 [[Flying]]
 
 [[references]]
