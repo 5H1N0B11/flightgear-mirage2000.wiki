@@ -1,6 +1,6 @@
 # Books #
 
-## A: Dassault Mirage: The Combat Log ##
+## B01: Dassault Mirage: The Combat Log ##
 
 Ref: Salvador Mafé Huertas, 1996; Schiffer Military History; ISBN: 0-7643-0168-3; 208 pages
 
@@ -9,16 +9,16 @@ Content:
 * p. 205: Illustration of the (Mirage IIIE) Cyrano Ilbis radar air-to-ground sweep as well as the Cyrano Ilbis radar blind penetration mode.
 * p. 206: Illustration of Mirage IIIE level bombing and [toss bombing](https://en.wikipedia.org/wiki/Toss_bombing).
 
-## B: Dassault Mirage 2000: Flying in Air Forces around the World ##
+## B02: Dassault Mirage 2000: Flying in Air Forces around the World ##
 
-Ref: Duke Hawkins; HMH Publications; HMH-DH-003; ISBN: 978-2-9602488-2-1; 108 pages
+Ref: Duke Hawkins, 2017?; HMH Publications; HMH-DH-003; ISBN: 978-2-9602488-2-1; 108 pages
 
 Content:
 * In general: High resolution and high detail photos of all parts for the Mirage - and all models.
 * Very few cockpit pictures - and instruments are not turned on.
 * Very few weapons pictures - and only a minor selection.
 
-## C: 35 Years of Air Superiority ##
+## B03: 35 Years of Air Superiority ##
 
 Ref: John Lekkas, 2023; Eagle Aviation; ISBN 978-618-85165-3-3; 124 pages
 
@@ -35,5 +35,14 @@ Content:
 
 ### No 23, November 1997 ###
 
-* Riccardo Niccoli: En vol sur Mirage 2000-5
-  * p. 7: cockpit view of the front panel. Shows amongst others the 4 stripes indication of not working screens and the possibility to repeat the VTM radar screen on the VTB. And good view on the lower left panel with the 3*6 button table. The buttons are blue when illuminated, but not much.
+#### A01: Riccardo Niccoli: En vol sur Mirage 2000-5 (4 pages) ####
+* p. 7: cockpit view of the front panel. Shows amongst others the 4 stripes indication of not working screens and the possibility to repeat the VTM radar screen on the VTB. And good view on the lower left panel with the 3*6 button table. The buttons are blue when illuminated, but not much.
+
+## World Air Power Journal ##
+
+### Volume 10 Autumn/Fall 1992 ###
+
+#### A02: Paul Jackson, Dassault Mirage 2000 (46 pages) ####
+* Detailed description with lots of pictures of all current at that time variants and all user countries. 
+* Quite a few pictures of weapons - some of which are not used any more.
+* p.60: instruments view of M-2000C and M-2000-5 (not very good resolution).  
