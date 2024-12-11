@@ -65,6 +65,12 @@ Ref: Alexandre Paringaux, 2016; Zéphyr Editions; "4"; ISBN 978-2-36118-211-3
 * p. 111: night illuminated front cockpit with working VTB (in simulator)
 * p. 62: picture of leg tablet
 
+## B08: Les Forces Aériennes Stratégiques: 50 ans d'alerte nucléaire ##
+
+Ref: Alexandre Paringaux, 2015; Zéphyr Editions; "3"; ISBN 978-2-36118-168-0
+
+* p. 4: picture of front cockpit 2000N by night illuminated (simulator)
+
 # Articles #
 
 ## Jets - L'aéronautique à réaction et son histoire ##
