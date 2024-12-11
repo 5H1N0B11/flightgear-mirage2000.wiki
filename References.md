@@ -39,6 +39,12 @@ Content:
 * VTM pictures: p. 71 (plus all other instruments in high resolution - but probably simulator) 
 * Picture of leg tablet: p. 66/67
 
+## B05: Mirage 2000D: Escadron de chasse 3/3 Ardennes ##
+ Ref: Alexandre Paringaux, 2013: Zéphyr Editions; "1"; ISBN 978-2-36118-122-2; 80 pages
+
+Content:
+* Picture of leg tablet: p. 57
+
 # Articles #
 
 ## Jets - L'aéronautique à réaction et son histoire ##
