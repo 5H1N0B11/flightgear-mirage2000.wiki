@@ -57,6 +57,12 @@ Content:
 * p. 84: back cockpit by night with instruments running (in simulator)
 * p. 107: front cockpit of crashed plane
 
+## B07: ##
+
+* Many weapon configurations - also conventional weapons (p. 94 & 96/97 4 GBU-12
+* p. 111: night illuminated front cockpit with working VTB (in simulator)
+* p. 62: picture of leg tablet
+
 # Articles #
 
 ## Jets - L'aéronautique à réaction et son histoire ##
