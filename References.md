@@ -57,7 +57,9 @@ Content:
 * p. 84: back cockpit by night with instruments running (in simulator)
 * p. 107: front cockpit of crashed plane
 
-## B07: ##
+## B07: Mirage 2000N: Escadron de Chasse 2/4 La Fayette ##
+
+Ref: Alexandre Paringaux, 2016; Zéphyr Editions; "4"; ISBN 978-2-36118-211-3
 
 * Many weapon configurations - also conventional weapons (p. 94 & 96/97 4 GBU-12
 * p. 111: night illuminated front cockpit with working VTB (in simulator)
