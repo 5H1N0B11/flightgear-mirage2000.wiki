@@ -62,3 +62,12 @@ Content:
 * Detailed description with lots of pictures of all current at that time variants and all user countries. 
 * Quite a few pictures of weapons - some of which are not used any more.
 * p.60: instruments view of M-2000C and M-2000-5 (not very good resolution).  
+
+# Links #
+
+* Armée de l'Air et de l'Éspace:
+  * Mirage 2000D: https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000
+  * Mirage 2000-5F: https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000-5f
+  * Air Actualités: https://www.calameo.com/accounts/14334
+  * YouTube channel: https://www.youtube.com/channel/UC9tdrNLs9QpsFZI050UARkQ
+  * Escadron de Chasse 1/2 "Cigognes"
