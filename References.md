@@ -39,11 +39,23 @@ Content:
 * VTM pictures: p. 71 (plus all other instruments in high resolution - but probably simulator) 
 * Picture of leg tablet: p. 66/67
 
-## B05: Mirage 2000D: Escadron de chasse 3/3 Ardennes ##
- Ref: Alexandre Paringaux, 2013: Zéphyr Editions; "1"; ISBN 978-2-36118-122-2; 80 pages
+## B05: Mirage 2000D: Escadron de Chasse 3/3 Ardennes ##
+
+Ref: Alexandre Paringaux, 2013: Zéphyr Editions; "1"; ISBN 978-2-36118-122-2; 80 pages
 
 Content:
 * Picture of leg tablet: p. 57
+
+## B06: Dans le Repair du Mirage 2000D: Nancy-Ochey ##
+
+Ref: Alexandre Paringaux, 2013; Zéphyr Editions; ISBN 978-2-36118-116-1; 144 pages
+
+Content:
+* A number of pictures of different weapon configurations - and some close-ups
+* p. 75: some instruments on the simulator consoles
+* p. 82: front cockpit by night with instruments running (in simulator)
+* p. 84: back cockpit by night with instruments running (in simulator)
+* p. 107: front cockpit of crashed plane
 
 # Articles #
 
