@@ -29,6 +29,16 @@ Content:
 * Instrument pictures: p. 25/81/88/89 (turned on - by night), p. 80 (turned on - by night backseat), p.88 (high resolution VTM)
 * HUD pictures (guns against F-16): p. 1/5/43/102
 
+## B04: Mirage 2000-5: Groupe de chasse 1/2 Cigognes ##
+
+Ref: Alexandre Paringaux, 2017: Zéphyr Editions; "5"; ISBN 978-2-36118-249-6; 179 pages
+
+Content:
+* HUD pictures: p. 7, 68 (simulator)
+* VTB pictures: p. 68 (simulator)
+* VTM pictures: p. 71 (plus all other instruments in high resolution - but probably simulator) 
+* Picture of leg tablet: p. 66/67
+
 # Articles #
 
 ## Jets - L'aéronautique à réaction et son histoire ##
