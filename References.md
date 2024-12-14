@@ -97,3 +97,37 @@ Ref: Alexandre Paringaux, 2015; Zéphyr Editions; "3"; ISBN 978-2-36118-168-0
   * Air Actualités: https://www.calameo.com/accounts/14334
   * YouTube channel: https://www.youtube.com/channel/UC9tdrNLs9QpsFZI050UARkQ
   * Escadron de Chasse 1/2 "Cigognes"
+
+# DVDs #
+
+## D01: Mirage 2000 - 20 Years in Hellenic Air Force Service ##
+
+Ref: www.11aviation.com; 87 minutes; Greek language / no subtitles
+
+Content:
+* File 05-3
+  * 21:05 minutes: HUD on ground
+* File 05-4
+  * 2:33 min: HUD on ground/take-off
+  * 5:13 - 07:50: (ditto)
+  * 10:00: HUD landing
+  * 11:00: HUD with seeker
+
+## D02: Mirage 2000-5 ##
+
+Ref: Hellenic Air Force Yearbook; Airutopia, David Maxwell; 2012 Special Projects; ca. 1 hour; mostly English with Greek subtitles.
+
+Content:
+* File 01_1:  
+  * 5:58: Roll-rate = 270 degs / second
+  * 7:09: HUD
+  * 27:45/28:21/20:03-29:24: target in HUD
+* File 01_2:
+  * 16:20: startup with engine gauge instrument
+  * 18:00: weapons page display
+  * 19:14: attitude page display
+  * 19:21: VTB tactical display
+  * 19:30: Navigation page display
+* File 01_3:
+  * 10:01 / 11:04: Backseater HUD
+
