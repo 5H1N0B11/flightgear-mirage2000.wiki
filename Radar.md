@@ -33,3 +33,7 @@ The radar has a set of modes and sub-modes (see the description in [FlightGear F
 * GMT: Ground Moving Target
 
 To change between main modes use `Key: Q` - to change between sub-modes use `Key: ctrl-q`.
+
+## Selecting Targets ##
+
+When in TWS mode the next target can be selected using `Key: y` (can be used several times to cycle between targets). To deselect the current target use `Key: ctrl-y`.
