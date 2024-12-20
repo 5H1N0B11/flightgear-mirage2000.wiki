@@ -1,3 +1,5 @@
+This page contains a structured selection of references, which can or have been used for modelling this FlightGear Mirage 2000. In general it is rather hard to get good data and even pictures for modern French fighters.
+
 # Books #
 
 ## B01: Dassault Mirage: The Combat Log ##
