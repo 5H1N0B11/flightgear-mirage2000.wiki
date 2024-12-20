@@ -73,6 +73,10 @@ Ref: Alexandre Paringaux, 2015; Zéphyr Editions; "3"; ISBN 978-2-36118-168-0
 
 * p. 4: picture of front cockpit 2000N by night illuminated (simulator)
 
+## B09: AMD-BA Mirage 2000D ##
+
+Ref: Frédéric Lert; Les Matériels de l'Armée de l'Air et de l'Aéronaval; Histoire & Collections; ISBN 978-2-35250-253-1
+
 # Articles #
 
 ## Jets - L'aéronautique à réaction et son histoire ##
