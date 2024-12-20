@@ -91,6 +91,14 @@ Ref: Alexandre Paringaux, 2015; Zéphyr Editions; "3"; ISBN 978-2-36118-168-0
 * Quite a few pictures of weapons - some of which are not used any more.
 * p.60: instruments view of M-2000C and M-2000-5 (not very good resolution).  
 
+## Nouvelle Revue d'Aeronautique et d'Astronautique ##
+
+### No. 2, 1997 ###
+
+#### A03: Georges Mas, Marc Pagliardini: Le Programme Radar RDY ####
+
+Retrieved as "The RDY Radar Program" translation for requester NAIC/TAEA (National Air Intelligence Center), document control number: NAIC-98-0124, translation number: NAIC-ID(RD)T-0124-98 from internet.
+
 # Links #
 
 * Armée de l'Air et de l'Éspace:
@@ -99,6 +107,14 @@ Ref: Alexandre Paringaux, 2015; Zéphyr Editions; "3"; ISBN 978-2-36118-168-0
   * Air Actualités: https://www.calameo.com/accounts/14334
   * YouTube channel: https://www.youtube.com/channel/UC9tdrNLs9QpsFZI050UARkQ
   * Escadron de Chasse 1/2 "Cigognes"
+
+* Dassault:
+  * [Mirage 2000-9 - engage special issue](https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2012/08/Mirage_2000-9_special_issue1.pdf)
+  * [Mirage 2000](https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/)
+
+* Others:
+  * [Forum thread: Mirage 2000 RDM/RDI/RDY Radars and other avionics](https://www.secretprojects.co.uk/threads/mirage-2000-rdm-rdi-rdy-radars-and-other-avionics.37018/)
+  * [Blog post](https://blog.naver.com/PostView.nhn?blogId=pwrangshion&logNo=110120276719): quite a few details on systems and weapons with pictures
 
 # DVDs #
 
