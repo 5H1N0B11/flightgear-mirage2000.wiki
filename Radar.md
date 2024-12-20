@@ -1,8 +1,8 @@
-# The Radar RDY #
+# The Real Radar RDY #
 
 The -5 version of the Mirage 2000 is equipped with the RDY (Radar Doppler Modèle Y - Radar Doppler Multitarget), which can be used in air-to-air and air-to-ground tasks. See descriptions in [English Wikipedia](https://en.wikipedia.org/wiki/Radar_Doppler_Multitarget) and [radartutorial.eu](https://www.radartutorial.eu/19.kartei/08.airborne/karte042.en.html). 
 
-# Modelled #
+# The Modelled Radar #
 
 The modelled radar is a copy of the [FlightGear F-16 Flight Control Radar](https://github.com/NikolaiVChr/f16/wiki/FCR), because it is already nicely modelled and the F-16 radar most probably is quite similar to the RDY-versions.
 
