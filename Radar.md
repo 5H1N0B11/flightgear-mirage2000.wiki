@@ -1,0 +1,17 @@
+# The Radar RDY #
+
+The -5 version of the Mirage 2000 is equipped with the RDY (Radar Doppler Modèle Y - Radar Doppler Multitarget), which can be used in air-to-air and air-to-ground tasks. See descriptions in [English Wikipedia](https://en.wikipedia.org/wiki/Radar_Doppler_Multitarget) and [radartutorial.eu](https://www.radartutorial.eu/19.kartei/08.airborne/karte042.en.html). 
+
+# Modelled #
+
+The modelled radar is a copy of the [FlightGear F-16 Flight Control Radar](https://github.com/NikolaiVChr/f16/wiki/FCR), because it is already nicely modelled and the F-16 radar most probably is quite similar to the RDY-versions.
+
+NB: in reality the different versions of the Mirage 2000 have different radars and different radar modes, but this is not modelled.
+
+## Radar Range ##
+
+The radar range can be increased by using `Key: R` - and decreased by using `Key: E`. Each key press is a factor 2 (e.g. from 20 nm to 40 nm)
+
+For air-to-air combat the range is up to 160 nm (depending on the mode), for ground and sea modes it is up to 80 nm (for ground auto 40 nm).
+
+When the radar mode changes (either by actively changing the radar mode or as a consequence of e.g. selecting a target), the range can change automatically.
