@@ -18,7 +18,7 @@ When the radar mode changes (either by actively changing the radar mode or as a 
 
 ## Radar Modes ##
 
-The radar has a set of modes and sub-modes (see the description in [FlightGear F-16 Fire-Control Radar](https://github.com/NikolaiVChr/f16/wiki/FCR)):
+The radar has a set of modes and sub-modes (see the description in [FlightGear F-16 Fire-Control Radar](https://github.com/NikolaiVChr/f16/wiki/FCR) - bearing in mind that the displays are different in the M2000 and not all functionality is the same):
 * CRM: Combined Radar Mode
   * RWS: Range while Search
   * TWS: Track while Search
