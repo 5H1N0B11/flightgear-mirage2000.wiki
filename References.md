@@ -103,6 +103,20 @@ Ref: Frédéric Lert; Les Matériels de l'Armée de l'Air et de l'Aéronaval; Hi
 
 Retrieved as "The RDY Radar Program" translation for requester NAIC/TAEA (National Air Intelligence Center), document control number: NAIC-98-0124, translation number: NAIC-ID(RD)T-0124-98 from internet.
 
+## Dassault Aviation - Engage! ##
+
+### Special Issue ###
+
+#### A04: Mirage 2000-9 ####
+
+[Download link](https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2012/08/Mirage_2000-9_special_issue1.pdf)
+
+### 2 - 2003 ###
+
+#### A05: RDY2 multi role, multi function radar ####
+
+#### A06: M53-P3 a new engine under the skin #### 
+
 # Links #
 
 * Armée de l'Air et de l'Éspace:
@@ -110,10 +124,10 @@ Retrieved as "The RDY Radar Program" translation for requester NAIC/TAEA (Nation
   * Mirage 2000-5F: https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000-5f
   * Air Actualités: https://www.calameo.com/accounts/14334
   * YouTube channel: https://www.youtube.com/channel/UC9tdrNLs9QpsFZI050UARkQ
-  * Escadron de Chasse 1/2 "Cigognes"
+  * Escadron de Chasse 1/2 "Cigognes": https://www.gc1-2cigognes.fr/
+  * Wikipedia FR: [Liste des escadres AdlA](https://fr.wikipedia.org/wiki/Liste_des_escadres_de_l%27Arm%C3%A9e_de_l%27air_fran%C3%A7aise)
 
 * Dassault:
-  * [Mirage 2000-9 - engage special issue](https://www.dassault-aviation.com/wp-content/blogs.dir/1/files/2012/08/Mirage_2000-9_special_issue1.pdf)
   * [Mirage 2000](https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/)
 
 * Others:
