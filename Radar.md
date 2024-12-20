@@ -37,3 +37,20 @@ To change between main modes use `Key: Q` - to change between sub-modes use `Key
 ## Selecting Targets ##
 
 When in TWS mode the next target can be selected using `Key: y` (can be used several times to cycle between targets). To deselect the current target use `Key: ctrl-y`.
+
+In other modes use the arrows on your keyboard (`Key: ⇐, ⇒, ⇑, ⇓`) to move the cursor on the VTM. Use `Key: l` (small L) to designate a target. You can also bind the cursor movement to your joystick of throttle like the following example (for vertical you just use the `cursor-slew-y property`):
+
+```
+<axis>
+	<name>Hat Switch Front Horizontal</name>
+	<desc>Slew cursor left/right</desc>
+	<number>
+		<windows>6</windows>
+	</number>
+	<binding>
+		<command>property-scale</command>
+		<property>controls/displays/cursor-slew-x</property>
+		<power>1</power>
+	</binding>
+</axis>
+```
