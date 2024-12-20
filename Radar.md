@@ -15,3 +15,21 @@ The radar range can be increased by using `Key: R` - and decreased by using `Key
 For air-to-air combat the range is up to 160 nm (depending on the mode), for ground and sea modes it is up to 80 nm (for ground auto 40 nm).
 
 When the radar mode changes (either by actively changing the radar mode or as a consequence of e.g. selecting a target), the range can change automatically.
+
+## Radar Modes ##
+
+The radar has a set of modes and sub-modes (see the description in [FlightGear F-16 Fire-Control Radar](https://github.com/NikolaiVChr/f16/wiki/FCR)):
+* CRM: Combined Radar Mode
+  * RWS: Range while Search
+  * TWS: Track while Search
+  * LRS: Long Range Search
+  * VS: Velocity Search
+* ACM: Air combat Mode
+  * ACM-20: 30 by 20 degrees HUD field of view
+  * ACM-60: 10 by 60 degrees HUD field of view
+  * ACM-BORE: boresight
+* SEA: Sea Navigation
+* GM: Ground Mapping
+* GMT: Ground Moving Target
+
+To change between main modes use `Key: Q` - to change between sub-modes use `Key: ctrl-q`.
