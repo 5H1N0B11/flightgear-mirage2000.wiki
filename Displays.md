@@ -21,6 +21,7 @@ At the bottom of the screen there is a heading scale (showing true of magnetic N
 The scale on the left side shows the radar antenna elevation / radar pitch. The number shows the number of bars (vertical scanning of the radar). The antenna elevation can be changed (`Key: i` for up, `Key: I` (capital i) for down, `Key: Y` for level).
 
 A flying target is shown as an open rectangle with a line showing the direction the target is flying at (the longer the line, the faster).
+
 ![fgfs-20241228154151](https://github.com/user-attachments/assets/bdf656a6-43ec-45a1-b130-af2dbbf5acfe)
 
 In TWS mode a target can be selected using `Key: y` (and deselected with `Key: ctrl-y`). When the target is selected, then the display is changed to a small cross (still with a line indicating the direction) and the targets identifier is displayed in the lower right corner.
