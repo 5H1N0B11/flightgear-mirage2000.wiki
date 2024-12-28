@@ -16,8 +16,18 @@ The top left corner shows the radar main mode (`Key: Q` to cycle) and the radar 
 
 The cursor can be moved with arrow keys on the keyboard or using a binding to a joystick. On the left side of the cursor the radar distance is shown, on the left side the top and bottom altitudes being scanned by the radar (in ft).
 
-At the bottom of the screen there is a heading scale (showing true of magnetic North depending on the setting done on the VTB). At the bottom on the left the three main weapon guidance modes are displayed: radar (RDR), laser designation point (LDP), GPS. The currently used guidance mode is displayed inside a box.
+At the bottom of the screen there is a heading scale (showing true of magnetic North depending on the setting done on the VTB). At the bottom on the left the three main weapon guidance modes are displayed: radar (RDR), laser designation point (LDP), GPS. The currently used guidance mode is displayed inside a box and can be changed using `Key: M`.
 
 The scale on the left side shows the radar antenna elevation / radar pitch. The number shows the number of bars (vertical scanning of the radar). The antenna elevation can be changed (`Key: i` for up, `Key: I` (capital i) for down, `Key: Y` for level).
 
+A flying target is shown as an open rectangle with a line showing the direction the target is flying at (the longer the line, the faster).
+![fgfs-20241228154151](https://github.com/user-attachments/assets/bdf656a6-43ec-45a1-b130-af2dbbf5acfe)
+
+In TWS mode a target can be selected using `Key: y` (and deselected with `Key: ctrl-y`). When the target is selected, then the display is changed to a small cross (still with a line indicating the direction) and the targets identifier is displayed in the lower right corner.
   
+![fgfs-20241228154140](https://github.com/user-attachments/assets/1c65f5f6-bb3b-4f64-a69e-ba67ff9aee8b)
+
+To select a target in another air-2-air or air-2-ground or air-2-see mode, the cursor must be moved over the middle of the target and then designated using `Key: l` (small L).
+
+![fgfs-20241228154224](https://github.com/user-attachments/assets/0b7d5c9d-0531-49b4-b481-b3d93f895c04)
+
