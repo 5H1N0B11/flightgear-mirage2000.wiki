@@ -20,6 +20,8 @@ At the bottom of the screen there is a heading scale (showing true of magnetic N
 
 The scale on the left side shows the radar antenna elevation / radar pitch. The number shows the number of bars (vertical scanning of the radar). The antenna elevation can be changed (`Key: i` for up, `Key: I` (capital i) for down, `Key: Y` for level).
 
+## Air-2-Air ##
+
 A flying target is shown as an open rectangle with a line showing the direction the target is flying at (the longer the line, the faster).
 
 ![fgfs-20241228154151](https://github.com/user-attachments/assets/bdf656a6-43ec-45a1-b130-af2dbbf5acfe)
@@ -32,3 +34,20 @@ To select a target in another air-2-air or air-2-ground or air-2-see mode, the c
 
 ![fgfs-20241228154224](https://github.com/user-attachments/assets/0b7d5c9d-0531-49b4-b481-b3d93f895c04)
 
+## Air-2-Sea ##
+
+Like all ground modes the radar picture is displayed as PPI.
+
+In air-2-sea mode the target is selected and designated using the cursor. A not designated target is shown as a diamond. 
+
+![fgfs-20241228161047](https://github.com/user-attachments/assets/afa14584-7af1-43a6-aca7-455de3b265c0)
+
+When selected the target is shown as a cross. There is no information about direction / speed displayed.
+
+![fgfs-20241228161102](https://github.com/user-attachments/assets/148649e4-0b87-4fc4-abce-f466796b5e71)
+
+## Air-2-Ground ##
+
+The following picture shows a few targets in ground mode (like for sea targets they are displayed as diamonds). Notice that the antenna elevation has been lowered a few degrees (radar pitch scale at left side) and one of the targets (boxed) has been designated using the laser - and therefore the LDP guidance mode is highlighted.
+
+![fgfs-20241228161648](https://github.com/user-attachments/assets/fb749dff-abfb-4fd0-96c0-1d9a5364f5c0)
