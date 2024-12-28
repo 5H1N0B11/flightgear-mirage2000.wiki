@@ -8,7 +8,7 @@ The Mirage 2000-5 has its name from the fact that it has 5 main displays:
 
 This is a specialty of the Mirage 2000-5. Being positioned just below the HUD, this screen allows the pilot to see radar related information without moving the head. Like the HUD the VTM's focal point is perceived to be at infinity.
 
-![vtm_default](https://github.com/user-attachments/assets/a967beb7-afd6-413a-a1ec-af52f6eaf49c
+![vtm_default](https://github.com/user-attachments/assets/a967beb7-afd6-413a-a1ec-af52f6eaf49c)
 
 Most radar pictures are displayed in a B-scope (see picture above), the sea and ground radar modes are displayed as Plan Position Indicator - cf. [Radar Displays](https://en.wikipedia.org/wiki/Radar_display) on Wikipedia.
 
