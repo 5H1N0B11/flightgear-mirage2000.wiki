@@ -6,6 +6,7 @@
 * `Key: :` (colon): toggle single or pair release of bombs (do not use with GBUs)
 * `Key: ;` (semi-colon): cycle through the ripple number (number of bombs release per release between 1 and 8)
 * `Key: _` (underscore): cycle through the distance between rippled release (steps of 5 metres)
+* `Key: M`: cycle through weapon guidance modes (e.g. LDP for laser guided ammunition)
 
 
 # CCIP #
@@ -27,3 +28,22 @@ The following picture shows CCRP guidance for a laser guided GBU12 bomb a few se
 The next picture shows a similar situation, but this time the weapon is a dumb free-fall bomb and the target has been designated using the ground radar.
 
 ![fgfs-20241228165041](https://github.com/user-attachments/assets/19bb1497-640a-461d-8ce5-915bfc0e9e9d)
+
+# Laser or GPS Designation #
+
+In the `Mirage 2000` menu there is a menu point `Ground Targeting`, which will display the following dialogue:
+
+![fgfs-20241228171043](https://github.com/user-attachments/assets/bb90c997-380f-4dca-afd0-56eaab124002)
+
+It is important to do all steps sequentially!
+
+You can acquire coordinates in two ways: either write the lon and lat directly into the fields - or click on the ground where you want to pick the coordinate and then press the top button (it will be disabled if no laser designation pod has been added to the airplane).
+
+Always the primary coordinates will be used to create/update targets, but a secondary pair can be input as well. A button can swap the primary and secondary coordinates.
+
+A sniped target (simulating what would be done with a laser) can be created with a button based on the primary coordinates. NB: the view can temporarily be changed automatically, such that the coordinate including its elevation above sea level can be fetched behind the scenes).
+
+The target can then be designated using another button.
+
+A FLIR view (`Key: F6`) can be activated and the button `Focus FLIR on Sniped Target` will then point the laser to the sniped coordinates. Thereby the coordinate can be improved by clicking exactly on the target through the FLIR and then updating the target.
+
