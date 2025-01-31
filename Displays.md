@@ -51,3 +51,22 @@ When selected the target is shown as a cross. There is no information about dire
 The following picture shows a few targets in ground mode (like for sea targets they are displayed as diamonds). Notice that the antenna elevation has been lowered a few degrees (radar pitch scale at left side) and one of the targets (boxed) has been designated using the laser - and therefore the LDP guidance mode is highlighted.
 
 ![fgfs-20241228161648](https://github.com/user-attachments/assets/fb749dff-abfb-4fd0-96c0-1d9a5364f5c0)
+
+# RWR #
+
+On the right MFD when clicking lest most button below the screen you can switch to the radar warning receiver ([RWR](https://en.wikipedia.org/wiki/Radar_warning_receiver)) screen.
+
+The screen is actually a combination of a RWR display and a counter-measures dispenser display.
+
+## Counter-Measures Dispenser Display ##
+
+At the right side of the RWR there are 4 indicators for dispensed counter-measures (flares and chaff). It is "could-be" interpretation of the decoy dispenser lights on the right top of the M2000-C canopy.
+
+![image](https://github.com/user-attachments/assets/9bae5346-f34d-4da6-942d-62abbdad451f)
+
+* `LL` = decoy dispenser (Lance-Leurres) - blue: blinks when counter-measures are being dispensed.
+* `EM` = chaff (Électro-magnétique) - amber: blinks when remaining quantity is at or below 20. Steady light when remaining quantity is at 0 (empty).
+* `IR` = flares (Infrarouges) - amber: blinks when remaining quantity is at or below 20. Steady light when remaining quantity is at 0 (empty).
+* `EO` = electro-optical (Électro-optique) - amber: not simulated.
+
+The total quantity of counter-measures simulated is 120. 2 are dispensed every second. No difference is made between flares and chaff in the simulation. Use `Key: q` to start dispensing and `Key: q` to stop dispensing.
