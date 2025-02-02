@@ -54,9 +54,18 @@ The following picture shows a few targets in ground mode (like for sea targets t
 
 # RWR #
 
-On the right MFD when clicking lest most button below the screen you can switch to the radar warning receiver ([RWR](https://en.wikipedia.org/wiki/Radar_warning_receiver)) screen.
+On the right MFD when clicking left most button below the screen you can switch to the radar warning receiver ([RWR](https://en.wikipedia.org/wiki/Radar_warning_receiver)) screen.
 
 The screen is actually a combination of a RWR display and a counter-measures dispenser display.
+
+![image](https://github.com/user-attachments/assets/d75c29b0-a527-4d52-ab22-6f60266bcdfc)
+
+The RWR displays a maximum of 12 threats. High level threats (e.g. with an STT lock or actively guiding a missile) are within the blue centre ring, lower level threats are closer to the outer ring. I.e. the distance from centre is an interpretation of threat and not a real distance. The position is a top-down view around your aircraft (nose towards up/North).
+
+Different types of threats are displayed with different symbols according to USA/NATO standards (i.e. not according to French symbology at the moment). `U` is for unknown threat, `S` is for surveillance aircraft (e.g. [AWACS](https://en.wikipedia.org/wiki/Airborne_early_warning_and_control) - which typically cannot shoot), and `AI` is for aircraft which have not yet been classified in OPRF.
+
+If there is a chevron below the symbol, then the threat has a radar lock on you. If there is a hat on top of the symbol, then the threat is either source to an active missile or guiding a semi-active missile. Only one missile in the air can be displayed - even though several might be in the air at the same time. The missile is shown with the symbol `W` close to the centre - again the distance is not the real distance and only the bearing relative to your aircraft is shown.
+
 
 ## Counter-Measures Dispenser Display ##
 
