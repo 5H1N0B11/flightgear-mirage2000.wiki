@@ -64,8 +64,15 @@ The RWR displays a maximum of 12 threats. High level threats (e.g. with an STT l
 
 Different types of threats are displayed with different symbols according to USA/NATO standards (i.e. not according to French symbology at the moment). `U` is for unknown threat, `S` is for surveillance aircraft (e.g. [AWACS](https://en.wikipedia.org/wiki/Airborne_early_warning_and_control) - which typically cannot shoot), and `AI` is for aircraft which have not yet been classified in OPRF.
 
-If there is a chevron below the symbol, then the threat has a radar lock on you. If there is a hat on top of the symbol, then the threat is either source to an active missile or guiding a semi-active missile. Only one missile in the air can be displayed - even though several might be in the air at the same time. The missile is shown with the symbol `W` close to the centre - again the distance is not the real distance and only the bearing relative to your aircraft is shown.
+![fgfs-20250202114320](https://github.com/user-attachments/assets/13433e6b-df53-438c-862c-9a3df28df9a0)
 
+If there is a chevron below the symbol, then the threat has a radar lock on you. If there is a hat on top of the symbol, then the threat is either source to an active missile or guiding a semi-active missile. Only one missile in the air can be displayed - even though several might be in the air at the same time. The missile is shown with the symbol `W` close to the centre - again the distance is not the real distance and only the bearing relative to your aircraft is shown. If a missile is in the air, then the related threats are blinking once per second.
+
+In addition to the visual indications there are sounds (refreshed every 0.5 seconds):
+* A new threat has been detected: continuous 1 kHz tone for 0.5 seconds.
+* A new radar lock (STT) has been detected: 1 kHz tone chopped at 25Hz for 0.5 seconds.
+* A semi-active missile is being supported: 1 kHz tone chopped at 25Hz for 0.5 seconds repeating after 0.5 seconds of silence.
+* An active radar missile is in the air: continuous 1 kHz tone chopped at 25Hz until the missile is not detected any more.
 
 ## Counter-Measures Dispenser Display ##
 
