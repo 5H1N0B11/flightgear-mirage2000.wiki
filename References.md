@@ -167,3 +167,19 @@ Content:
 * File 01_3:
   * 10:01 / 11:04: Backseater HUD
 
+# YouTube Videos #
+
+## Mirage 2000 Planète Science ##
+
+URL: https://www.youtube.com/watch?v=MoVsmaIs_pU
+
+Content:
+* At around 9 minutes for ca. 2 minutes: live images of the 5 screens
+
+## DGA : Le Mirage 2000B qui se prenait pour un Rafale ##
+
+URL: https://www.youtube.com/watch?v=a5ZwYXixT28
+
+Content:
+* At around 6 minutes for ca. 1 minutes (and also before and after) close-up pictures of the CC422 gun-pod
+
