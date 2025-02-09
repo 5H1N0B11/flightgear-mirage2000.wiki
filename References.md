@@ -183,3 +183,17 @@ URL: https://www.youtube.com/watch?v=a5ZwYXixT28
 Content:
 * At around 6 minutes for ca. 1 minutes (and also before and after) close-up pictures of the CC422 gun-pod
 
+## Le Mirage 2000 - Documentaire sur l'aviation ##
+
+URL: https://www.youtube.com/watch?v=jDCxWEynbu4
+
+Content:
+* At around 21:30 for ca. 15 seconds live pictures left MFD (in simulator)
+
+## ##
+
+URL: https://www.youtube.com/watch?v=bFHF9j_LvPk
+
+Content:
+* From around 29-41 minutes (with interruptions): walk-through of the cockpit, which gives a good insight into the French terms used.
+* some live footage of HUD here and there.
