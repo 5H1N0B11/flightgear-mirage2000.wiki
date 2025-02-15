@@ -190,10 +190,10 @@ URL: https://www.youtube.com/watch?v=jDCxWEynbu4
 Content:
 * At around 21:30 for ca. 15 seconds live pictures left MFD (in simulator)
 
-## ##
+## AB Moteurs Mirage 2000 ##
 
 URL: https://www.youtube.com/watch?v=bFHF9j_LvPk
 
 Content:
 * From around 29-41 minutes (with interruptions): walk-through of the cockpit, which gives a good insight into the French terms used.
-* some live footage of HUD here and there.
+* Some live footage of HUD here and there.
