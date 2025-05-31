@@ -2,6 +2,8 @@
 
 [[Flying]]
 
+[[Flight-Modes-and-Views]]
+
 [[Displays]]
 
 [[Radar]]
